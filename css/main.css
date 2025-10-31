@@ -1,0 +1,132 @@
+
+
+#workoutApp{
+    margin-top:100px;
+}
+.tracker{
+    font-size: 14px;
+    margin-top:50px;
+    border:5px solid;
+    border-color:#333333;
+    width:600px;
+
+}
+
+.tracker,
+.tracker *{
+    
+    font-family: sans-serif;
+    margin:auto;
+    border-collapse:collapse;
+    
+    
+}
+
+.tracker th{
+    font-size:1.15em;
+    text-align: left;
+    font-weight:normal;
+    color:#ffffff;
+    background:#960338;
+   
+}
+
+.tracker th,
+.tracker td{
+    padding:0.5em;
+
+  
+}
+.tracker tbody{
+    border:3px solid;
+}
+
+.tracker__entries .tracker__row {
+    background: #eeeeee;
+   
+}
+
+.tracker__row input{
+   background: #eeeeee;
+}
+.tracker__entries .tracker__row:nth-child(odd) 
+{
+    background: #dddddd;
+}
+
+.tracker__row:nth-child(odd) input{
+   background: #dddddd;
+}
+
+
+.tracker__date,
+.tracker__workout,
+.tracker__duration
+{
+    display:inline-block;
+    box-sizing: border-box;
+    font-size:1em;
+    height:2.5em;
+    padding:0.5em 0;
+    border:none;
+    outline:none;
+    background:none;
+   
+}
+
+.tracker__duration{
+    
+    width:3em;
+    text-align:right;
+    
+}
+
+
+.tracker__notes{
+    
+    width:60px;
+    text-align:right;
+    border:2px solid white;
+    
+}
+
+.tracker__button{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    background:none;
+    border:none;
+    font-family:sans-serif;
+    font-size:small;
+    box-shadow: 2px 2px 5px gray;
+    color:red;    
+    margin-left:0.5em;
+    cursor:pointer;
+}
+
+
+.tracker__button:hover{
+    background:rgba(0,0,0,0.1);
+}
+
+.tracker__row--add{
+   
+
+    background:#ffffff;
+    text-align:center;
+
+}
+
+.tracker__row--add td{
+   
+    border-top:3px solid #333333;
+    padding:0.8em 1em;
+    color:blue;
+    cursor:pointer;
+}
+.tracker__add{
+text-align:right;
+}
+.tracker__add:hover{
+    background:rgba(0,0,0,0.1);
+}
